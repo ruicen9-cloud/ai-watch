@@ -1,0 +1,5 @@
+[
+  {"name":"OpenAI News","url":"https://openai.com/news/rss.xml","kind":"官方发布"},
+  {"name":"Anthropic News","url":"https://www.anthropic.com/rss.xml","kind":"官方发布"},
+  {"name":"Hugging Face Blog","url":"https://huggingface.co/blog/feed.xml","kind":"开源生态"}
+]

@@ -1,0 +1,10 @@
+{
+  "site": "AI情报站",
+  "updated": "2026-12-26",
+  "sources": [
+    {"title":"Introducing GPT-6.2 Astra and Sol","url":"https://openai.com/index/introducing-gpt-6-2-astra-sol/","publisher":"OpenAI"},
+    {"title":"Models | OpenAI API","url":"https://developers.openai.com/api/docs/models","publisher":"OpenAI"},
+    {"title":"Models | Anthropic","url":"https://www.anthropic.com/news/models","publisher":"Anthropic"}
+  ],
+  "note": "发布前请重新抓取来源并核对时间、地区、价格与可用性。"
+}
