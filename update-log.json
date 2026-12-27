@@ -1,18 +1,10 @@
 {
-  "updated": "2026-12-26T13:03:47.942336+00:00",
-  "items": 0,
+  "updated": "2026-12-27T03:27:09.820557+00:00",
+  "items": 24,
   "errors": [
     {
-      "source": "OpenAI News",
-      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
-    },
-    {
       "source": "Anthropic News",
-      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      "error": "HTTP Error 404: Not Found"
     }
   ]
 }
